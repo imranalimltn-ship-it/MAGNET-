@@ -1,0 +1,8 @@
+Integrity Check,Train-Val,Train-Test,Val-Test,Status
+Patient ID overlap,0,0,0,PASS
+Case ID overlap,0,0,0,PASS
+Image ID overlap,0,0,0,PASS
+Filename overlap,0,0,0,PASS
+Full 300-D exact duplicates,0,0,0,PASS
+Full 300-D rounded duplicates,0,0,0,PASS
+Full 300-D near-duplicates,0,0,0,PASS

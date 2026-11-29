@@ -1,0 +1,5 @@
+Feature_Branch,Input_Dimension,Selection_Method,Selected_Features,Contribution_Percentage
+EfficientNet-B0,256,Branch-wise mRMR,100,33.33
+Attention-Guided GAN,256,Branch-wise mRMR,100,33.33
+Handcrafted,256,Branch-wise mRMR,100,33.33
+Final Multimodal Representation,768,Balanced feature-level fusion,300,100.0

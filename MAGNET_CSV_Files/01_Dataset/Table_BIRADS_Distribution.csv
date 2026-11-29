@@ -1,0 +1,13 @@
+Split,BI_RADS,Count
+Train,1,1327
+Train,3,288
+Train,4,78
+Train,5,16
+Validation,1,193
+Validation,3,40
+Validation,4,10
+Validation,5,4
+Test,1,267
+Test,3,57
+Test,4,14
+Test,5,4

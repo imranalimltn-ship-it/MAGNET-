@@ -1,0 +1,4 @@
+Split,Normal,Abnormal,Total
+Training,1327,382,1709
+Validation,193,54,247
+Test,267,75,342

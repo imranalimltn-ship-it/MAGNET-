@@ -1,0 +1,4 @@
+Split,Normal,Abnormal,Total
+Train,1327,384,1711
+Validation,193,54,247
+Test,267,75,342

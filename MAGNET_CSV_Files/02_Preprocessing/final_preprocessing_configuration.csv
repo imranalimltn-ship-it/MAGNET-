@@ -1,0 +1,2 @@
+Step_1,Step_2,Step_3,Step_4,Final_Size,Normal_Class,Abnormal_Class
+Grayscale conversion,CLAHE enhancement,Aspect-ratio preserving resize,Zero padding,256x256,BI-RADS 1,BI-RADS 3/4/5

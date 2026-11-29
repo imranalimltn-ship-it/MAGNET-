@@ -1,0 +1,2 @@
+Configuration,Accuracy (%),Balanced Accuracy (%),Sensitivity (%),Specificity (%),Precision (%),F1-score (%),ROC-AUC (%),TN,FP,FN,TP,Test Images
+EfficientNet-B0,97.95,98.21,98.67,97.75,92.5,95.48,99.82,261,6,1,74,342

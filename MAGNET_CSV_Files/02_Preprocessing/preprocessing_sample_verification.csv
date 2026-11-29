@@ -1,0 +1,7 @@
+Sample,Class,BI_RADS,Patient_ID,View,Side,Raw_Height,Raw_Width,Processed_Height,Processed_Width,Image_Path
+1,NORMAL,1,BC010921,CC,L,3584,2816,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads1/2013_BC010921_ CC_L.png
+2,NORMAL,1,BC019561,MLO,L,3584,2816,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads1/2017_BC019561_ MLO_L.png
+3,NORMAL,1,BC006681,CC,R,3584,2816,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads1/2018_BC006681_ CC_R.png
+4,ABNORMAL,3,BC0025182,MLO,R,578,467,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads3/2019_BC0025182_ MLO_R_1.png
+5,ABNORMAL,3,BC0024204,MLO,L,578,467,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads3/2018_BC0024204_ MLO_L.png
+6,ABNORMAL,4,BC0023241,MLO,L,578,467,256,256,/content/drive/MyDrive/King Abdulaziz University Mammogram Dataset/birads4/2018_BC0023241_ MLO_L.png

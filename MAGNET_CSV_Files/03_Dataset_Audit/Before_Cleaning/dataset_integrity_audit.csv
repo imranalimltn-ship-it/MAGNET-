@@ -1,0 +1,2 @@
+Train_Samples,Validation_Samples,Test_Samples,Patient_Column,Image_Column,Train_Val_Patient_Overlap,Train_Test_Patient_Overlap,Val_Test_Patient_Overlap,Train_Val_Path_Overlap,Train_Test_Path_Overlap,Val_Test_Path_Overlap,Missing_Image_Files
+1711,247,342,patient_id,image_path,0,0,0,0,0,0,0
