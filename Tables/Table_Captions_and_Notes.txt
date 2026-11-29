@@ -1,0 +1,20 @@
+Table 1. Patient-level distribution of the training, validation, and test sets.
+Note. No patient appeared in more than one split. The Normal and Abnormal columns report mammogram counts. Normal includes BI-RADS category 1, and Abnormal includes BI-RADS categories 3, 4, and 5.
+
+Table 2. Feature groups and corresponding numbers of extracted features.
+Note. Each preprocessed mammogram yielded 230 handcrafted features across nine groups. GLCM stands for gray-level co-occurrence matrix, and LBP stands for local binary pattern.
+
+Table 3. Summary of dimensional transformations across the feature branches.
+Note. Each branch contributed 256 features, yielding a 768-dimensional vector when the three outputs were concatenated. The same dimensions were verified across the training, validation, and test sets. CBAM stands for Convolutional Block Attention Module.
+
+Table 4.  Final training and architectural configuration of the proposed framework.
+Note. Minimum redundancy–maximum relevance (mRMR) retained 100 features per branch, yielding a 300-dimensional fusion input.
+
+Table 5. Summary of recent studies related to mammographic and breast-imaging analysis.
+Note. The final column highlights differences between the reviewed studies and the proposed MAGNET framework. DCE-MRI stands for dynamic contrast-enhanced magnetic resonance imaging, GAN for generative adversarial network, and mRMR for minimum redundancy–maximum relevance.
+
+Table 6.  Classification performance of the proposed framework on the independent patient-level test set.
+Note. Metrics were calculated per mammogram on the held-out test set, with abnormal images as the positive class.
+
+Table 7. Classification performance under different feature configurations.
+Note. Accuracy is reported as a percentage. MAGNET achieved the highest accuracy (99.71%), exceeding EfficientNet-B0, the best-performing individual feature configuration (97.95%), by 1.76 percentage points.
