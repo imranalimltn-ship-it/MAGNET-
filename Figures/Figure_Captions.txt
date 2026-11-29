@@ -1,0 +1,17 @@
+Figure 1. Overall architecture of the proposed framework for mammographic abnormality classification. The framework integrates EfficientNet-B0 semantic representations, an attention-guided GAN representation, and handcrafted mammographic descriptors, followed by dimensional alignment, branch-wise mRMR feature selection, and anti-collapse adaptive branch gating for heterogeneous multi-representation fusion.
+
+Figure 2. Mammographic preprocessing pipeline. The input mammogram undergoes breast-region extraction, percentile-based intensity normalization, CLAHE enhancement, effective-resolution control, aspect-ratio-preserving resizing, and zero-padding to obtain the standardized 256 × 256 representation used by the feature-learning branches.
+
+Figure 3. Attention-Guided GAN: lesion Localization and segmentation Visualization.
+
+Figure 4. Balanced branch-wise mRMR feature selection. The mRMR procedure retains 100 discriminative features from each branch-EfficientNet-B0, AG-GAN, and handcrafted descriptors—forming a balanced 300-dimensional multimodal representation for subsequent adaptive fusion.
+
+Figure 5. Confusion matrix of the proposed framework on the independent patient-level test set comprising 342 mammograms from 75 previously unseen patients.
+
+Figure 6. Performance comparison of the individual feature branches and the complete MAGNET framework in terms of accuracy, sensitivity, specificity, and F1-score on the independent patient-level test set.
+
+Figure 7. Balanced branch-wise mRMR feature selection, retaining the top 100 features from each 256-dimensional representation branch to construct the final 300-dimensional fused representation.
+
+Figure 8. Adaptive branch contributions of the EfficientNet-B0, attention-guided GAN, and handcrafted feature branches for normal and abnormal mammograms.
+
+Figure 9. t-SNE visualization of heterogeneous mammographic representations before and after branch-wise mRMR feature selection and final fusion. Panels (a–c) show the original 256-dimensional representations of EfficientNet-B0, Attention-GAN, and handcrafted features, respectively; panels (d–f) show their corresponding 100-dimensional selected representations; and panel (g) presents the final 300-dimensional fused representation.
