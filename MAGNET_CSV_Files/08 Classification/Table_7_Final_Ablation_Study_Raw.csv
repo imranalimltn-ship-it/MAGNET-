@@ -1,0 +1,5 @@
+Configuration,Manuscript_Reported_Features,Test_Images,Accuracy,Balanced_Accuracy,Precision,Sensitivity,Specificity,F1,ROC_AUC,TN,FP,FN,TP,Source_File,Source_Record,Record_Type
+EfficientNet-B0,100,342,0.979532163743,0.982097378277,0.925,0.986666666667,0.977528089888,0.954838709677,0.9982,261,6,1,74,EfficientNet-B0(1).csv,"Author-confirmed rerun; feature count reported in manuscript, not independently verified",Consolidated test results; not original execution output
+Attention-GAN,100,342,0.938596491228,0.93191011236,0.821428571429,0.92,0.943820224719,0.867924528302,0.980274656679,252,15,6,69,ablation_test_results.csv,A2_AttentionGAN,Consolidated test results; not original execution output
+Handcrafted,100,342,0.973684210526,0.968764044944,0.923076923077,0.96,0.977528089888,0.941176470588,0.998302122347,261,6,3,72,ablation_test_results.csv,A3_Handcrafted,Consolidated test results; not original execution output
+MAGNET,300,342,0.997076023392,0.998127340824,0.986842105263,1,0.996254681648,0.993377483444,1,266,1,0,75,ablation_test_results.csv,A7_Proposed_Full_Multimodal,Consolidated test results; not original execution output
